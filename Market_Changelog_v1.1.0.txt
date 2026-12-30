@@ -1,0 +1,26 @@
+
+
+=====================================================================
+تغییرات نسخه ۱٫۱٫۰ (برای فیلد «تغییرات» / What's new در بازار)
+=====================================================================
+فارسی:
+- رفع مشکل ذخیره‌سازی: «ادامه» و «بارگذاری» از منوی اصلی به‌درستی کار می‌کنند؛ ذخیره‌ها در حافظهٔ بزرگ‌تر و ایمن‌تر نگهداری می‌شوند؛ ذخیرهٔ خودکار در هر نوبت و هنگام خروج؛ دکمهٔ «ادامه» همیشه آخرین ذخیره را باز می‌کند
+- چهار سناریوی جدید: ۱۹۱۴، ۱۹۳۹، ۱۹۶۲ و ۲۱۰۰
+- سیستم مأموریت‌ها با پاداش پول، نفوذ و ثبات
+- عملیات مخفی: سرقت فناوری، تحریک ناآرامی و خرابکاری اقتصادی
+- ۹ رویداد جدید (در مجموع ۲۳)، ۱۰ دستاورد جدید (در مجموع ۲۰) و تالار افتخار
+- راهنمای بازی و آموزش سریع برای بازیکنان تازه‌وارد
+- ظاهر زیباتر: آیکون برای نوار بالا و منوها، انیمیشن دریا، منوی اصلی جمع‌وجورتر
+- آیکون‌های لینکدین و اینستاگرام سازنده؛ نظرتان را برایم بنویسید!
+- بهبود تعادل هوش مصنوعی و پایداری
+
+English:
+- Fixed saving: Continue and Load Game from the main menu now work; saves use larger, safer storage; autosave every turn and on exit; Continue always opens your newest save
+- Four new era scenarios: 1914, 1939, 1962 and 2100
+- Missions with money, influence and stability rewards
+- Covert operations: steal technology, incite unrest, sabotage the economy
+- 9 new events (23 total), 10 new achievements (20 total) and a Hall of Fame
+- In-game How to Play guide and a quick tour for new players
+- Nicer look: icons in the top bar and menus, animated sea, tighter main menu
+- Creator's LinkedIn and Instagram buttons - tell me what you think!
+- AI budget balance and stability improvements
